@@ -36,8 +36,9 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; letter-spacing: -0
 .monogram {
   font-family: var(--head); font-weight: 700; text-decoration: none;
   width: 40px; height: 40px; display: grid; place-items: center;
-  border: 1.5px solid var(--accent); border-radius: 10px; color: var(--accent);
+  border: 1.5px solid var(--accent); border-radius: 50%; color: var(--accent); overflow: hidden;
 }
+.monogram img { width: 100%; height: 100%; object-fit: cover; }
 .nav nav { display: flex; gap: clamp(12px, 3vw, 28px); align-items: center; }
 .nav nav a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
 .nav nav a:hover { color: var(--text); }
@@ -83,7 +84,7 @@ h2 { font-size: clamp(2rem, 4.5vw, 3rem); margin-bottom: 16px; }
 }
 .hero-visual img {
   position: relative; border-radius: 24px; border: 1px solid var(--line);
-  aspect-ratio: 3 / 4; object-fit: cover; width: 100%; height: auto; max-height: 78vh;
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; width: 100%; height: auto; max-height: 78vh;
 }
 .hero-visual figcaption { position: relative; color: var(--muted); font-size: 0.85rem; margin-top: 10px; text-align: center; }
 
